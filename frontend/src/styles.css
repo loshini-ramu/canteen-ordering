@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#182230;background:#f6f7f9;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}
+.app-shell{max-width:1180px;margin:auto;padding:0 28px}.topbar{height:82px;display:flex;align-items:center;gap:13px;border-bottom:1px solid #e7e9ed}
+.brand-mark{width:43px;height:43px;border-radius:14px;background:#fff0df;display:grid;place-items:center;font-size:23px}
+.topbar strong{display:block;font-family:Manrope;font-size:16px}.topbar small{display:block;color:#87909e;font-size:12px;margin-top:3px}
+.qr-toggle{margin-left:auto;border:1px solid #e1e5eb;background:white;border-radius:10px;padding:10px 14px;color:#27364b;font-weight:700}
+.hero{margin:28px 0 35px;border-radius:22px;background:#172b4d;color:white;padding:38px 48px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;min-height:230px}
+.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:700;color:#e7a45e;margin:0 0 9px}.hero h1{font:800 37px/1.12 Manrope;margin:0}.hero h1 span{color:#f5b66e}.hero p:not(.eyebrow){color:#d2d9e4;font-size:14px}.hero-art{font-size:100px;margin-right:70px;filter:drop-shadow(0 15px 15px #0c1b33)}
+.table-pill{display:inline-block;background:#294367;border-radius:20px;padding:8px 13px;font-size:12px;margin-top:9px}
+.content-grid{display:grid;grid-template-columns:minmax(0,1fr) 355px;gap:30px;align-items:start}.section-heading,.cart-heading{display:flex;align-items:end;justify-content:space-between}
+.section-heading h2,.cart-heading h2{font:800 23px Manrope;margin:0}.section-heading>span,.cart-heading>span{font-size:12px;color:#87909e}
+.category{margin-top:24px}.category h3{font:700 16px Manrope;margin:0 0 13px}.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.food-card{background:white;border:1px solid #edf0f3;border-radius:15px;padding:14px;display:grid;grid-template-columns:52px 1fr 32px;gap:11px;align-items:center;position:relative;min-height:112px}
+.food-emoji{height:50px;width:50px;border-radius:13px;background:#fff5e9;display:grid;place-items:center;font-size:25px}
+.food-info h4{font-size:13px;margin:0 0 4px}.food-info p{font-size:10px;color:#8993a1;margin:0 0 8px;line-height:1.4}.food-info strong{font-size:13px;color:#172b4d}
+.add-btn{width:30px;height:30px;border:0;border-radius:9px;background:#172b4d;color:white;font-size:20px}
+.qty-tag{position:absolute;bottom:7px;right:13px;font-size:9px;color:#2d8a62}
+.cart-card{background:white;border:1px solid #e9edf1;border-radius:17px;padding:20px;position:sticky;top:18px;box-shadow:0 8px 28px #172b4d0a}
+.cart-heading{align-items:center;margin-bottom:20px}.cart-heading h2{font-size:19px}
+.cart-card label,.qr-panel label{display:block;font-size:11px;font-weight:700;color:#526071;margin:13px 0 6px}
+.cart-card input,.qr-panel input{width:100%;border:1px solid #e2e6eb;border-radius:9px;padding:10px 11px;outline:none;font-size:12px}.cart-card input:focus,.qr-panel input:focus{border-color:#5576a5}
+.cart-items{margin:15px 0}.empty-cart{text-align:center;padding:20px 0;color:#929baa}.empty-cart span{font-size:27px}.empty-cart p{font-size:13px;font-weight:700;margin:8px 0 3px}.empty-cart small{font-size:11px}
+.cart-line{display:grid;grid-template-columns:1fr auto auto;gap:9px;align-items:center;padding:11px 0;border-bottom:1px solid #f0f1f3}.cart-line-info strong{display:block;font-size:11px}.cart-line-info small{display:block;font-size:10px;color:#929baa;margin-top:4px}.cart-line>strong{font-size:11px}
+.stepper{display:flex;align-items:center;gap:7px}.stepper button{width:21px;height:21px;border:1px solid #e3e7ec;background:white;border-radius:6px;color:#172b4d}.stepper b{font-size:11px}
+.total-line{display:flex;justify-content:space-between;padding:13px 0;border-top:1px solid #e9edf1;font-size:13px}.total-line strong{font-size:18px;font-family:Manrope}
+.payment-options{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}.payment-option{border:1px solid #e5e8ed;border-radius:9px;background:white;padding:9px 4px;font-size:10px;font-weight:700;color:#526071}.payment-option span{display:block;font-size:16px;margin-bottom:4px}.payment-option.selected{border-color:#172b4d;background:#f0f4fa;color:#172b4d}
+.primary-btn{border:0;border-radius:10px;background:#e89c4d;color:#172b4d;font-weight:800;padding:13px 15px;font-size:12px;margin-top:13px}.primary-btn:disabled{opacity:.55;cursor:not-allowed}.full{width:100%}
+.demo-note{font-size:10px;line-height:1.4;color:#9a6a31;background:#fff8ec;padding:8px;border-radius:7px}.error-box{background:#fff0ef;color:#b43b35;padding:11px;border-radius:9px;font-size:12px;margin-top:15px}.info{font-size:13px;color:#778292}
+footer{text-align:center;color:#9aa2ad;font-size:10px;padding:35px 0 22px}
+.qr-panel{display:flex;justify-content:space-between;align-items:center;gap:20px;background:white;border:1px solid #e8ebef;border-radius:14px;padding:16px 20px;margin-top:15px}.qr-panel h3{margin:0;font:700 15px Manrope}.qr-panel p{font-size:11px;color:#7c8795;margin:5px 0}.qr-panel input{max-width:120px}.qr-code{padding:7px;border:1px solid #edf0f3;border-radius:8px}
+.success-page{min-height:100vh;display:grid;place-items:center;padding:20px;background:#f5f7fa}.success-card{background:white;border:1px solid #e9edf1;border-radius:20px;padding:35px;max-width:430px;width:100%;text-align:center;box-shadow:0 12px 40px #172b4d10}.success-icon{margin:auto auto 16px;width:52px;height:52px;border-radius:50%;background:#e4f6ed;color:#26945f;display:grid;place-items:center;font-size:28px}.success-card h1{font:800 24px Manrope;margin:0 0 8px}.success-card>p:not(.eyebrow){font-size:13px;color:#778292}.order-summary{background:#f7f8fa;border-radius:12px;padding:14px 16px;margin:20px 0;text-align:left}.order-summary div{display:flex;justify-content:space-between;padding:7px 0;font-size:12px}.order-summary span{color:#7d8794}.order-summary strong{color:#25364d}.success-card .eyebrow{margin-bottom:8px}
+@media(max-width:850px){.content-grid{grid-template-columns:1fr}.cart-card{position:static}.hero-art{margin-right:10px}.menu-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.app-shell{padding:0 14px}.hero{padding:28px 23px;min-height:200px}.hero h1{font-size:30px}.hero-art{font-size:65px;margin:0}.menu-grid{grid-template-columns:1fr}.food-card{min-height:100px}.qr-panel{align-items:flex-start}.qr-code canvas{width:95px!important;height:95px!important}}
+
+.complaint-trigger{margin-left:auto;border:1px solid #e4a05a;background:#fff8ef;color:#8b541f;border-radius:10px;padding:10px 14px;font-size:12px;font-weight:800}
+.complaint-trigger:hover{background:#ffefd9}
+.modal-backdrop{position:fixed;inset:0;z-index:20;background:#101b2dcc;display:grid;place-items:center;padding:18px;overflow-y:auto}
+.complaint-modal{position:relative;background:#fff;border-radius:18px;padding:28px;width:min(100%,480px);max-height:calc(100vh - 36px);overflow-y:auto;box-shadow:0 24px 80px #07132655}
+.complaint-modal h2{font:800 23px Manrope;margin:0 0 6px;color:#182230}
+.complaint-intro{font-size:12px;color:#7c8795;margin:0 0 18px}
+.modal-close{position:absolute;right:16px;top:12px;border:0;background:#f1f3f6;border-radius:50%;width:30px;height:30px;font-size:22px;color:#536071}
+.complaint-modal label{display:block;font-size:11px;font-weight:700;color:#526071;margin:12px 0 6px}
+.complaint-modal input,.complaint-modal select,.complaint-modal textarea{width:100%;border:1px solid #e2e6eb;border-radius:9px;padding:10px 11px;outline:none;font:12px 'DM Sans',sans-serif;background:#fff;color:#182230}
+.complaint-modal textarea{resize:vertical;min-height:90px}
+.complaint-modal input:focus,.complaint-modal select:focus,.complaint-modal textarea:focus{border-color:#5576a5}
+.complaint-success,.complaint-error{padding:10px;border-radius:8px;font-size:11px;line-height:1.45}
+.complaint-success{background:#eaf8f0;color:#23754b}.complaint-error{background:#fff0ef;color:#b43b35}
+@media(max-width:560px){.topbar{gap:9px}.complaint-trigger{padding:9px 10px;font-size:11px}.complaint-modal{padding:24px 19px}}
