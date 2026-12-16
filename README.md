@@ -54,7 +54,9 @@ npm install
 npm run dev
 ```
 
-Set `VITE_API_BASE_URL` in `frontend/.env` to the backend origin without `/api` (for example `https://api.example.com`). Vite reads this value at build time; rebuild the frontend after changing it. `frontend/.env.example` is a template, and `.env` files are ignored by Git.
+Set `VITE_API_BASE_URL` in the Vercel project's environment variables to the backend URL (for example `https://api.example.com`). This value can be the origin or include a trailing `/api`; the frontend normalizes either form. Set it for the Vercel environment you deploy to, then trigger a new deployment because Vite embeds it at build time. `frontend/.env.example` is a local template, and `.env` files are ignored by Git.
+
+Also set the backend's `CORS_ALLOWED_ORIGINS` environment variable to the exact public frontend origin (for example `https://your-project.vercel.app`, without a trailing slash or path). This is separate from `VITE_API_BASE_URL`; the latter belongs to the frontend build, while CORS is enforced by the backend.
 
 Open the URL printed by Vite (normally `http://localhost:5173`).
 
